@@ -1,0 +1,66 @@
+:root {
+  --bg: #f4f1eb;
+  --panel-bg: rgba(255, 255, 255, 0.72);
+  --input-bg: rgba(255, 255, 255, 0.9);
+  --row-bg: rgba(255, 255, 255, 0.7);
+  --chip-bg: rgba(122, 92, 255, 0.1);
+  --border: rgba(42, 34, 77, 0.12);
+  --text: #4f4863;
+  --text-strong: #1b1630;
+  --muted: #6f6787;
+  --accent: #7a5cff;
+  --success: #18794e;
+  --warning: #9a5b00;
+  --danger: #b42318;
+  color-scheme: light;
+  font: 16px/1.5 Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background:
+    radial-gradient(circle at top, rgba(122, 92, 255, 0.1), transparent 28%),
+    linear-gradient(180deg, #faf7f2 0%, var(--bg) 100%);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: transparent;
+}
+
+body,
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  min-height: 100svh;
+}
+
+h1 {
+  margin: 0;
+  color: var(--text-strong);
+  font-size: clamp(2.5rem, 6vw, 4.5rem);
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+button:disabled,
+input:disabled {
+  cursor: not-allowed;
+}
+
+a {
+  color: inherit;
+}

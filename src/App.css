@@ -1,0 +1,229 @@
+.page-shell {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.hero-panel {
+  display: grid;
+  gap: 1rem;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background:
+    radial-gradient(circle at top right, rgba(122, 92, 255, 0.16), transparent 32%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.06), transparent 100%);
+}
+
+.eyebrow,
+.field-label,
+.panel-note,
+.game-meta,
+.copy-feedback {
+  font-size: 0.9rem;
+}
+
+.eyebrow,
+.field-label {
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero-copy,
+.panel-note,
+.game-meta,
+.empty-state,
+.copy-feedback {
+  margin: 0;
+  color: var(--muted);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.hero-stats span {
+  padding: 0.55rem 0.85rem;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--text-strong);
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(20rem, 1fr);
+  gap: 1.5rem;
+}
+
+.panel {
+  min-width: 0;
+  padding: 1.5rem;
+  border: 1px solid var(--border);
+  border-radius: 1.5rem;
+  background: var(--panel-bg);
+}
+
+.search-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  background: var(--input-bg);
+  color: var(--text-strong);
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.search-input:focus-visible,
+.action-button:focus-visible,
+.ghost-button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.game-list,
+.selected-list {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.selected-list {
+  list-style: decimal;
+  padding-left: 1.25rem;
+}
+
+.game-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  background: var(--row-bg);
+}
+
+.game-title {
+  margin: 0;
+  color: var(--text-strong);
+  font-weight: 600;
+}
+
+.selected-panel {
+  display: grid;
+  gap: 1rem;
+  align-self: start;
+}
+
+.selected-header,
+.selected-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.action-button,
+.ghost-button {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.7rem 1rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.action-button:hover,
+.ghost-button:hover {
+  transform: translateY(-1px);
+}
+
+.action-button {
+  background: var(--accent);
+  color: #fff;
+}
+
+.ghost-button {
+  background: transparent;
+  border-color: var(--border);
+  color: var(--text-strong);
+}
+
+.action-button:disabled,
+.ghost-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.copy-feedback {
+  min-height: 1.25rem;
+}
+
+.copy-feedback-copied {
+  color: var(--success);
+}
+
+.copy-feedback-error {
+  color: var(--danger);
+}
+
+.warning-state {
+  color: var(--warning);
+}
+
+.error-state {
+  color: var(--danger);
+}
+
+.empty-state {
+  padding: 1rem;
+  border: 1px dashed var(--border);
+  border-radius: 1rem;
+  background: var(--row-bg);
+}
+
+@media (max-width: 960px) {
+  .page-shell {
+    padding: 1rem;
+  }
+
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+
+  .panel,
+  .hero-panel {
+    padding: 1.2rem;
+  }
+
+  .selected-header,
+  .selected-actions,
+  .game-row {
+    align-items: flex-start;
+  }
+
+  .selected-header,
+  .selected-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
